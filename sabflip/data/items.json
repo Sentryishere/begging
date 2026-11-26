@@ -1,0 +1,2654 @@
+[
+  {
+    "name": "La Summer Grande",
+    "value": "8000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-summer-grande-bdaeb1a1-6669-4c96-9934-6cec571a2e67.webp",
+    "rarity": "Common"
+  },
+  {
+    "name": "Noobini Pizzanini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/noobini-pizzanini-e72cf530-cc8e-4028-8cbc-ea33d040aeaa.webp",
+    "rarity": "Common"
+  },
+  {
+    "name": "Fluriflura",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/fluriflura-cf0e560a-8073-4144-b28f-bbf09215519d.webp",
+    "rarity": "Common"
+  },
+  {
+    "name": "Pipi Kiwi",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pipi-kiwi-0b89f09f-b331-4a41-b164-17ec1bca1883.webp",
+    "rarity": "Common"
+  },
+  {
+    "name": "Lirilì Larilà",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/lirili-larila-ed9ab6b8-faba-451b-a648-161ae381232f.webp",
+    "rarity": "Common"
+  },
+  {
+    "name": "Noobini Santanini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/noobini-santanini-f87ba71b-2b1c-4b71-b8c8-cc2285cb2fb3.webp",
+    "rarity": "Common"
+  },
+  {
+    "name": "Svinina Bombardino",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/svinina-bombardino-c898d68e-f030-431d-9c12-93e8782aec8f.webp",
+    "rarity": "Common"
+  },
+  {
+    "name": "Pipi Corni",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pipi-corni-c0eee1cf-fa3d-4a6d-a058-4d8b0c7211af.webp",
+    "rarity": "Common"
+  },
+  {
+    "name": "Raccooni Jandelini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/raccooni-jandelini-a0c93683-78b8-4049-9275-c8eadd452876.webp",
+    "rarity": "Common"
+  },
+  {
+    "name": "Talpa Di Fero",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/talpa-di-fero-7803a826-1efe-4abd-994e-17b5202f476f.webp",
+    "rarity": "Common"
+  },
+  {
+    "name": "Tartaragno",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tartaragno-b21efbda-49b7-41d6-a4c5-7dc929e94926.webp",
+    "rarity": "Common"
+  },
+  {
+    "name": "Tim Cheese",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tim-cheese-283768e7-c6e1-459f-8a1e-69f4c2189075.webp",
+    "rarity": "Common"
+  },
+  {
+    "name": "Gangster Footera",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/gangster-footera-832df2d2-b865-446d-9971-f20a5c77e3ea.webp",
+    "rarity": "Rare"
+  },
+  {
+    "name": "Ta Ta Ta Ta Sahur",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ta-ta-ta-ta-sahur-47dcf781-8d0d-435a-87f8-cbc52047664e.webp",
+    "rarity": "Rare"
+  },
+  {
+    "name": "Boneca Ambalabu",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/boneca-ambalabu-cf1b9615-e090-4420-91f7-5aca37469ff0.webp",
+    "rarity": "Rare"
+  },
+  {
+    "name": "Cacto Hipopotamo",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cacto-hipopotamo-27cd353a-d1ab-4074-80ea-65805c20fb94.webp",
+    "rarity": "Rare"
+  },
+  {
+    "name": "Cupcake Koala",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cupcake-koala-0bb35b1b-f36c-441b-b496-b04295c64b15.webp",
+    "rarity": "Rare"
+  },
+  {
+    "name": "Frogo Elfo",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/frogo-elfo-fcf0efa0-3fd7-4806-bc50-989e2135d997.webp",
+    "rarity": "Rare"
+  },
+  {
+    "name": "Bandito Bobritto",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bandito-bobritto-f58a0d5a-591a-404b-94eb-e77f6e2a72a1.webp",
+    "rarity": "Rare"
+  },
+  {
+    "name": "Pinealotto Fruttarino",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pinealotto-fruttarino-9ab5f4b0-73b3-4337-ae4e-566a53b8b920.webp",
+    "rarity": "Rare"
+  },
+  {
+    "name": "Pipi Avocado",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pipi-avocado-e2b992b5-089d-4080-b2bb-e31cd46f5f4a.webp",
+    "rarity": "Rare"
+  },
+  {
+    "name": "Trippi Troppi",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/trippi-troppi-0795006b-6563-4932-8b72-d36169fe7614.webp",
+    "rarity": "Rare"
+  },
+  {
+    "name": "Tric Trac Baraboom",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tric-trac-baraboom-47c26d1c-d4a2-4137-a437-eac3121b71f2.webp",
+    "rarity": "Rare"
+  },
+  {
+    "name": "Bambini Crostini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bambini-crostini-4fb7325b-a52a-4301-afc3-7d4f9064f18c.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Brr Brr Patapim",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/brr-brr-patapim-cfe73018-2815-4311-b9c1-dbaf39287bcb.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Avocadini Guffo",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/avocadini-guffo-84c72d36-f4dd-4d40-8116-92d59ecd6547.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Bananita Dolphinita",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bananita-dolphinita-697630a4-8f14-47e0-b388-5ae9ad1bb876.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Wombo Rollo",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/wombo-rollo-8a0a8d6e-837d-4d92-9e51-86d19a2ab62f.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Avocadini Antilopini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/avocadini-antilopini-7ebbadbf-2063-48a0-af12-be92cf978d7f.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Trulimero Trulicina",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/trulimero-trulicina-ecba7d48-a1e1-4d6c-8cf1-ed6b89d91282.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Salamino Penguino",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/salamino-penguino-af27a6dc-4864-43a9-b866-1220d812e1f0.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Cappuccino Assassino",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cappuccino-assassino-f7502d72-6da6-46c4-9abb-099b7d6df970.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Doi Doi Do",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/doi-doi-do-3a5449a2-8347-4a2e-b05c-4d924b174bd1.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Easter Bunny",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/easter-bunny-147a0dc6-f823-4978-85da-75479c94a7d2.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Brri Brri Bicus Dicus Bombicus",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/brri-brri-bicus-dicus-bombicus-29e350aa-31f9-426a-8490-3e337325c75e.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Frogato Pirato",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/frogato-pirato-411c15b6-22b2-46be-86f5-73439625fc9a.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Malame Amarele",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/malame-amarele-8ae32283-4770-4e87-89d3-a5d971b8c020.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Mangolini Parrocini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/mangolini-parrocini-d1889bed-e62d-4fec-ac0d-237998a39829.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Mummio Rappitto",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/mummio-rappitto-6d403545-8539-4078-908a-a9ba5af449c0.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Penguin Tree",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/penguin-tree-80b34107-1cf7-4e2e-8bfc-15e7d094f8cf.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Penguino Cocosino",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/penguino-cocosino-81f5adcd-3745-4efe-84cf-8e593a0cab0a.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Ti Ti Ti Sahur",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ti-ti-ti-sahur-44955753-b16e-4f5a-95e6-5947cf0cfcf1.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Perochello Lemonchello",
+    "value": "1",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/perochello-lemonchello-502400a3-b068-4091-963d-de3ced21cc74.webp",
+    "rarity": "Epic"
+  },
+  {
+    "name": "Strawberrelli Flamingelli",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/strawberrelli-flamingelli-16f983ca-b7ee-4ae5-9f02-95b7cef366fa.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Ballerina Cappuccina",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ballerina-cappuccina-dbcafcf2-550e-4e06-9eed-cb8e6cd8fef1.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Chef Crabracadabra",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chef-crabracadabra-526b3152-a6aa-4bff-94b2-9f8e2084118f.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Quivioli Ameleonni",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/quivioli-ameleonni-38ecad50-36f9-4814-b111-0e0b9d3704ec.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Pipi Potato",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pipi-potato-84f58915-ecae-4da7-be63-6000032373c0.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Glorbo Fruttodrillo",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/glorbo-fruttodrillo-68f0d767-fb58-49ad-9e49-de2d3409833f.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Lionel Cactuseli",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/lionel-cactuseli-53325802-db04-455b-8b85-9e2c10f8ccb6.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Pandaccini Bananini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pandaccini-bananini-801d6e5b-80bd-4f98-b371-106b1d4bfc04.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Chimpanzini Bananini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chimpanzini-bananini-24de17f3-b43a-411a-adb8-5770f53c20fd.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Bandito Axolito",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bandito-axolito-080d2d03-8640-45f6-80fe-e7e6c4ae5a1d.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Buho de Fuego",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/buho-de-fuego-503e6873-188d-49f2-bff5-a162e60a7314.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Burbaloni Loliloli",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/burbaloni-loliloli-063407c1-9a44-49c3-8668-c0d63a1c209d.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Caramello Filtrello",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/caramello-filtrello-bda6cabc-e2e0-4b6f-a375-d5bf3c6b9cfb.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Chocco Bunny",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chocco-bunny-dd1d9b69-abb7-44c8-8db0-f224112ef801.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Clickerino Crabo",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/clickerino-crabo-67cc930e-4162-48ba-9508-590f48dd60ac.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Cocosini Mama",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cocosini-mama-e9d9137d-2ba4-420e-b3de-cfb15d665f83.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Electro Quacko",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/electro-quacko-85764137-b376-4721-86b4-fdb4c2aceba6.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Blueberrinni Octopusini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/blueberrinni-octopusini-d97bec5b-8aa6-4a65-a75a-2bf69af4ec83.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Sigma Boy",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/sigma-boy-a09bd165-85a4-48ba-8a88-c2206ca7ab65.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Pi Pi Watermelon",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pi-pi-watermelon-bd8c0be5-34fb-4786-9b68-d629af033551.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Puffaball",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/puffaball-74dd236f-f0c3-453c-abb1-02314a409e0f.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Quackula",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/quackula-527f769f-3844-41d7-863d-67c1a72c5215.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Sealo Regalo",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/sealo-regalo-a72445c9-8386-4c96-a370-616a6fef1719.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Sigma Girl",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/sigma-girl-24647fe8-9eef-411a-96c6-f2f680216f9d.webp",
+    "rarity": "Legendary"
+  },
+  {
+    "name": "Bananito Bandito",
+    "value": "2000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bananito-bandito-a2a74104-3149-4505-a30a-329500b5dd3c.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Bombombini Gusini",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bombombini-gusini-b76116df-1d6b-4d31-b264-78f70bb123e8.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Brutto Gialutto",
+    "value": "30",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bruto-gialutto-82a1ed48-aee7-40c0-ab5b-2797de976c40.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Fizzy Soda",
+    "value": "30",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/fizzy-soda-e2718759-ab64-49d4-8323-0382e03f9ced.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Cachorrito Melonito",
+    "value": "30",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cachorrito-melonito-7585dca8-4833-4cce-ac2c-bed9eb1c8109.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Bombardiro Crocodilo",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bombardiro-crocodilo-2d1bb327-e942-4a48-bfaf-286182cf18fd.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Toiletto Focaccino",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/toiletto-focaccino-32602566-7c7e-4573-aa3d-7fa7d686e847.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Orangutini Ananassini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/orangutini-ananassini-c00d86f7-555a-4779-ade1-b32d8ba6521b.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Avocadorilla",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/avocadorilla-050358dc-6acc-4efd-b51b-c436186998a8.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Bee Loco",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bee-loco-07548b14-8b4b-420e-ae83-d72d63639908.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Rhino Toasterino",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/rhino-toasterino-37415359-5ec3-4947-ba05-84abe5dae569.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Carrotini Brainini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/carrotini-brainini--270e2d0b-232b-4c38-9355-c3a4a3ec0120.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Centrucci Nuclucci",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/centrucci-nuclucci-bf47beab-6b5d-4983-8926-61730209719f.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Frigo Camelo",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/frigo-camelo-a45759ec-8f15-4b6c-9f2e-0d9321df598b.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Ganganzelli Trulala",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ganganzelli-trulala-c6b170b0-a87c-4cd3-a1dd-72bf284fc46a.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Lerulerulerule",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/lerulerulerule-f7414e99-5058-45c7-860a-6e1e39f8333c.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Gorillo Subwoofero",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/gorillo-subwoofero-41c0a512-ffd0-4a9b-b550-eb0699783336.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Cavallo Virtuoso",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cavallo-virtuoso-4ecdd2f4-2dfd-4e63-8489-cd48468f9301.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Carloo",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/carloo-6c0069ad-c9b6-439b-81f0-14347a128fe1.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Jacko Spaventosa",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/jacko-spaventosa-9e54159a-8d94-4fa3-896e-e630042601a4.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Jingle Jingle Sahur",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/jingle-jingle-sahur-ccbc8aa1-d117-4e5a-b530-8da4c67c9f70.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Los Noobinis",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-noobinis-271b668d-a598-4316-8b48-f94ebdc0837b.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Magi Ribbitini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/magi-ribbitini-1f237342-cfdf-44fe-9829-c5f53ae293df.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Te Te Te Sahur",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/te-te-te-sahur-ebb36bbc-15a1-4c8f-98c7-464b61bd3c76.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Rhino Helicopterino",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/rhino-helicopterino-d4b3b63d-c92c-476a-b3d3-eca0def034dd.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Gorillo Watermelondrillo",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/gorillo-watermelondrillo-a788cae1-9bf2-4431-a9b9-2b5831979be3.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Spioniro Golubiro",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/spioniro-golubiro-2f2ae305-e1b9-47aa-9c3a-1e715a4381b4.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Spongini Quackini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/spongini-quackini-22f7a914-ce9d-47cd-aa1c-858953d06879.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Stoppo Luminino",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/stoppo-luminino-1d11efa6-0e7a-4239-b719-632083c930b4.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Mythic Lucky Block",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/mythic-lucky-block-dcdedc4b-cfb2-49f3-939d-c8284e66eb72.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Tigrilini Watermelini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tigrilini-watermelini-a625531c-bcac-403d-9d38-ecfe17326255.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Tob Tobi Tobi",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tob-tobi-tobi-c1d9b349-990f-407d-85c6-0ce131306ddb.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Tree Tree Tree Sahur",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tree-tree-tree-sahur-45487880-14c3-4aad-850a-e719c3f4d4fe.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Tracoducotulu Delapeladustuz",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tracoducotulu-delapeladustuz-75f5dcd2-061b-4293-b347-3b9d92495928.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Zibra Zubra Zibralini",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/zibra-zubra-zibralini--54913ba3-caf9-4c53-81cb-05df143a65cb.webp",
+    "rarity": "Mythic"
+  },
+  {
+    "name": "Bambu Bambu Sahur",
+    "value": "2000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bambu-bambu-sahur-578d1053-53df-4a82-a75f-d2a9f64a66ec.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Appelini",
+    "value": "900",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/appelini-77773df2-9dd9-4877-bbd0-1afa4a2235d2.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Aquanaut",
+    "value": "400",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/aquanaut-76533f16-659a-4053-8d9a-0d6719339350.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Tralalita Tralala",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tralalita-tralala-b958265e-3ebd-4d28-9aeb-4c14258e5f61.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Girafa Celestre",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/girafa-celestre-943f8a9b-bd8d-4d0f-8dc5-45069fe22c2f.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Tractoro Dinosauro",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tractoro-dinosauro-352d6324-3775-4383-b695-e8244cc2ebf0.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Mastodontico Telepiedone",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/mastodontico-telepiedone-717cdf68-b53f-4b82-80f8-e2dec7a1574b.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Los Orcalitos",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-orcalitos-590b2acb-0764-4289-9b18-f48495b63103.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Tralalero Tralala",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tralalero-tralala-e98afbe7-b355-47ae-b0ec-4067838a40d3.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Ballerino Lololo",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ballerino-lololo-115d98a8-fa73-4c17-98eb-eb8b59dbefac.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Orcalero Orcala",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/orcalero-orcala-948111e8-7990-499e-998f-6ce98e5b508b.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Cocofanto Elefanto",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cocofanto-elefanto-7a1b1788-477c-407b-ab8e-6acfab2451c8.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Trippi Troppi Troppa Trippa",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/trippi-troppi-troppa-trippa-61d7b9c9-da38-41cd-a03f-4c35f14569f9.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Pakrahmatmamat",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pakrahmatmamat-d692e591-73fe-4260-a25d-f73a4f313491.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Trenostruzzo Turbo 3000",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/trenostruzzo-turbo-3000-cde70a3c-ee0d-4687-a436-a0ec6a6622f2.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Bulbito Bandito Traktorito",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bulbito-bandito-traktorito-2cac6ee1-1f23-4251-bf01-05097c38182c.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Ballerina Peppermintina",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ballerina-peppermintina-bb089f98-afb6-4c75-9230-ed34ee508871.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Belula Beluga",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/belula-beluga-2d1c4b2e-74a2-4d44-adfc-f06dbae32288.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Boba Panda",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/boba-panda-e7fb628c-31b3-4659-8731-180faa5737a9.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Bombardini Tortinii",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bombardini-tortinii-7c9308ba-d261-46c0-9c63-0aaed9a98a7d.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Buho de Noelo",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/buho-de-noelo-2e9d7feb-1709-4b88-99cb-20f22e5dc27a.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Bunny tralala",
+    "value": "300",
+    "image": "https://pub-0da4d3f5ffc249f79653b80ad2ffefc6.r2.dev/brainrots/bunny-tralala-1c26d6cc-eab9-49a2-8547-0acbace8706a.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Piccione Macchina",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/piccione-macchina-49be2730-8a2c-4f9a-a8ed-bec99c61c50f.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Cacasito Satalito",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cacasito-satalito-421f069f-e9b7-4748-b2c8-21affcc5b337.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Capi Taco",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/capi-taco-2dffd4b5-3d5a-400d-bd0c-29db4f10e9ce.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Cappuccino Clownino",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cappuccino-clownino-7f5f85da-e57f-4766-9308-3b94a6e3f0a5.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Chihuanini Taconini",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chihuanini-taconini-cd372eb8-4fd2-4600-9290-1abea7708b2f.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Chrismasmamat",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chrismasmamat-d8abbb90-b596-48b8-a32c-3983492eb6e1.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Cocoa Assassino",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cocoa-assassino-a9547217-6147-49fd-99dd-e367df775146.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Corn Corn Corn Sahur",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/corn-corn-corn-sahur-964e8d7e-7377-42d9-9eee-1531115c2043.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Crabbo Limonetta",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/crabbo-limonetta-f2e9ab70-10a9-4704-89c5-72e4ec29c7ae.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Dolphini Jetskini",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/dolphini-jetskini--5f5f82cf-a022-42c2-ae51-275b910816f5.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Tartaruga Cisterna",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tartaruga-cisterna-1d5474c1-a195-451b-8b1b-d624edb18c99.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Espresso Signora",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/espresso-signora-8310167c-0f73-4588-8718-b07fc6835501.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Extinct Ballerina",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/extinct-ballerina-130fd96a-4d86-4d10-bfec-ce415f680f3a.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Frio Ninja",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/frio-ninja-be8833f5-4bc7-4d0b-97da-3859492a8b2e.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Gattatino Neonino",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/gattatino-neonino-2d54607a-2c66-4a92-970d-e6e3a799cfe6.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Gattatino Nyanino",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/gattatino-nyanino-747d4ad1-ff5b-41c3-8fa2-0d366faec9ab.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Gattito Tacoto",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/gattito-tacoto-ec2cc7ed-17f4-40f2-90bc-d6e6cce209f1.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Ginger Cisterna",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ginger-cisterna-4379bcba-55bb-4482-b518-ea39959dcb1b.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Ginger Globo",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ginger-globo-085e85ca-c68a-4708-9adf-f689254ecf26.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Granchiello Spiritell",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/granchiello-spiritell-fe092675-cf93-4bca-935c-441e42072f52.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Jacko Jack Jack",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/jacko-jack-jack-d91ad797-d933-476d-986a-36fb1f7b2e12.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Karkerheart Luvkur",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/karkerheart-luvkur-202f9d4b-7b32-44d9-b70a-54b3da617edc.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Krupuk Pagi Pagi",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/krupuk-pagi-pagi-17a1bd49-8526-48f4-b526-0227d0f82a06.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Las Cappuchinas",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/las-cappuchinas-b492db96-3ed5-41fc-a89a-00bf96b7aee3.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Lazy Ducky",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/lazy-ducky-ea95f5dd-5178-4b2d-b5aa-a7de89931002.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Los Bombinitos",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-bombinitos-40e21ff2-4bc7-4303-aa37-9754ef967227.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Los Chihuaninis",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-chihuaninis-ae1c7213-0266-465e-b61e-9565278e7543.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Los Crocodillitos",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-crocodillitos-a1a9fef5-88aa-4c4a-b340-d276d80efb03.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Los Gattitos",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-gattitos-28c54afa-2d50-4a69-9302-6030c537cc3d.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Los Tipi Tacos",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-tipi-tacos-93b70597-2c5f-49be-b435-74c367226f92.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Los Tung­tung­tung­citos",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-tungtungtungcitos-fe240574-bccc-4632-ae34-0ebb89a55f2b.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Lumaca Malefica",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/lumaca-malefica-a13f070f-2ac7-4165-9183-289a626cfd5a.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Luv Luv Luv",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/luv-luv-luv-f7b36bca-90d6-45b3-af6a-e904efc43854.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Matteo",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/matteo-056b946a-e44b-4dcf-be99-cf5bb41920b3.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Money Money Man",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/money-money-man-c590e052-03de-43eb-833c-7bf8fd168a13.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Mummy Ambalabu",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/mummy-ambalabu-f1f6b40c-2ef5-4287-8c19-f4513a6547f2.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Noo La Polizia",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/noo-la-polizia-bce890ef-a8ef-4af5-8c09-4e084b9f5e01.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Pop Pop Sahur",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pop-pop-sahur-9c8e3773-1613-4310-9cf3-c3b8dcecdee3.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Orcalita Orcala",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/orcalita-orcala-0ea3caae-d075-48f4-bc8d-e4459f8ffafc.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Pakrahmatmatina",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pakrahmatmatina-22e7dece-2e68-4929-a3dd-f0d521deb9e3.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Pandanini Frostini",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pandanini-frostini-9852c61f-9a07-4e31-83e3-2a1d3e4aeb71.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Piccionetta Machina",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/piccionetta-machina-3ce5e34f-d874-4b40-8c97-679e9cef601d.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Pineaplino",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pineaplino-9742f8bf-7722-45ae-aab1-1d1030474413.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Pretzo Robo",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pretzo-robo-cea55c2a-103f-4702-a39c-98d8d6512b5c.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Tigroligre Frutonni",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tigroligre-frutonni-bbf4ccba-1156-48c1-8450-2cfe40dbed43.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Skull Skull Skull",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/skull-skull-skull-55626264-f405-4d95-93f9-d8340cd2f700.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Snailenzo",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/snailenzo-61998b88-8fc8-4af6-943e-bb7ff6d5f01b.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Squalanana",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/squalanana-9200cc40-f161-4607-aae4-49a66b64b47f.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Odin Din Din Dun",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/odin-din-din-dun-c63825b2-fc41-43ab-a508-3f17c6dee897.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Statutino Libertino",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/statutino-libertino-c6757149-8789-4606-88ad-4551bdd34475.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Tentacolo Tecnico",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tentacolo-tecnico-23b25e90-945a-4a66-885b-1154cdb43fe1.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Tipi Topi Taco",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tipi-topi-taco-a2ba84a9-67fc-4f84-9de6-6457d26cb9e7.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Tootini Shrimpini",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tootini-shrimpini--c3d068a2-0186-4cb5-9ca8-0a91ba2a8d6b.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Trenotubo Axolotrico 9000",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/trenotubo-axolotrico-9000-6d68fcd4-4966-42f1-824d-ca5721dfefc3.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Unclito Samito",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/unclito-samito-3a709d5c-974c-4723-87ac-a7ba44577622.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Urubini Flamenguini",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/urubini-flamenguini-a30a2aac-7edc-47d4-8f46-d2410d3b67fc.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Vampira Cappuccina",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/vampira-cappuccina-c4d6ca35-2508-46a2-b82f-1bb94826c744.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Yeti Claus",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/yeti-claus-55386d75-4ac1-47dd-bec4-b2c74dafd113.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Anpali Babel",
+    "value": "200",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/anpali-babel-2abb6736-fa92-4194-97d7-44218082cf4e.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Brasilini Berimbini",
+    "value": "200",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/brasilini-berimbini-fa29f27d-cf2f-4a27-90f9-6a4821ae126e.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Alessio",
+    "value": "100",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/alessio-c344c5aa-db30-4f00-9d63-8043afcdfbca.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Tortuginni Sandcastlini",
+    "value": "100",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tortuginni-sandcastlini-e4bb1343-02c2-4b75-8f9b-14f6398f3fcc.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Tukanno Bananno",
+    "value": "100",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tukanno-bananno-f7835eaa-e84e-4ebe-8b69-4f7c09d84134.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Brr es Teh Patipum",
+    "value": "70",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/brr-es-teh-patipum-be2a1971-9d5b-47a1-a7eb-b4a896cf49e1.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Brainrot God Lucky Block",
+    "value": "50",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/brainrot-god-lucky-block-e9c1176f-27d2-470f-aec1-ef1de2f32adc.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Craburger",
+    "value": "10",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/craburger-f3f613e3-fb3e-4e47-9f02-6cc230959869.webp",
+    "rarity": "Brainrot God"
+  },
+  {
+    "name": "Spyder Elephant",
+    "value": "66500000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/spyder-elephant-0d0bdd57-3e85-4d43-a873-0386a9cd3839.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Signore Carapace",
+    "value": "5300000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/signore-carapace-9150f42d-719f-4b91-98b5-d326762dff29.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Elefanto Frigo",
+    "value": "1720000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/elefanto-frigo-a634614e-e1e3-405f-828f-cb6eefd95f1b.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Arcadragon",
+    "value": "1466000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/arcadragon-10c7bd0e-5d25-43b4-a58b-9af1db4a23aa.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Love Love Bear",
+    "value": "1000000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/love-love-bear-75981866-4ff4-4ed5-b43e-f16ef8a2ddc8.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Griffin",
+    "value": "750000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/griffin-7f5190ff-c453-4b9b-b679-188210416e15.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Antonio",
+    "value": "660000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/antonio-fc6e7716-370e-4732-8d60-6debba84cbe3.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Dragon Gingerini",
+    "value": "600000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/dragon-gingerini-4ce706d7-6748-4f8a-97f4-3a0d19929d0d.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Dragon Aquanini",
+    "value": "450000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/dragon-aquanini-19f72a85-10fb-4717-94be-f69e492ec111.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Kalika Bros",
+    "value": "410000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/kalika-bros-c8bc0a07-d69d-4e7f-9d48-ef9bfb1b16a7.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Fishino Clownino",
+    "value": "320000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/fishino-clownino-2f25bfa9-a311-49d9-9bff-8ea887f3b50a.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Supreme Combinasion",
+    "value": "320000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-supreme-combinasion-eab7feb0-e1f1-4e07-82f0-a66f00124275.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Digi Narwhal",
+    "value": "300000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/digi-narwhal-e5c8146e-30c7-4b3e-ad7e-bede2bbe52bb.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Tirilikalika Tirilikalako",
+    "value": "300000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tirilikalika-tirilikalako-412411ac-0302-4d57-885a-d90e867f9d42.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Pancake and Syrup",
+    "value": "290000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pancake-and-syrup-3ee3c13e-0ca4-4e9f-a799-93e4405c1694.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Ginger Gerat",
+    "value": "270000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ginger-gerat-864aa3b3-c6ca-4250-9255-c1d0282f418e.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Hydra Bunny",
+    "value": "200000",
+    "image": "https://pub-0da4d3f5ffc249f79653b80ad2ffefc6.r2.dev/brainrots/hydra-bunny-bd77517c-4ebe-441a-9a14-baf25973ffb7.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Kraken",
+    "value": "175000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/kraken-4464b4ed-b40e-4e07-9e8b-b8daff7efc74.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Bunny and Eggy",
+    "value": "154000",
+    "image": "https://pub-0da4d3f5ffc249f79653b80ad2ffefc6.r2.dev/brainrots/bunny-and-eggy-33a36415-2916-4817-9bbf-6e4421c7326e.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Hydra Dragon Cannelloni",
+    "value": "145000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/hydra-dragon-cannelloni-0ef42c04-be8d-4ee1-ad08-a08cfa93aada.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Dug dug dug",
+    "value": "130000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/dug-dug-dug-f25d9cb4-fc5b-4af6-8b26-79dc4b557cfa.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Rico Dinero",
+    "value": "125000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/rico-dinero-886b45ca-af53-4699-b1df-baa17b2ae8f9.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Venuspino",
+    "value": "120000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/venuspino-a5dbb4f9-949d-407a-ac75-1cd789eec9f2.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Dragon Cannelloni",
+    "value": "100000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/dragon-cannelloni-833e087b-b2dd-4c95-a4cc-908c2928ab3b.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Jelly Moby",
+    "value": "100000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/jelly-moby-423f5dfd-753e-47e9-aa25-e7b87ac44f0a.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Duggy Bros",
+    "value": "94000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/duggy-bros-2e1a7880-de6d-4e41-aca9-72ff8c2ec9bf.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Ketupat Bros",
+    "value": "90000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ketupat-bros-738d40a6-cc1f-4067-ab13-5448b87e08d5.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Globa Steppa",
+    "value": "80000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/globa-steppa-25801427-7f52-4502-812c-fd99b5ee5e4f.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Casa Boo",
+    "value": "67000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-casa-boo-5f416e37-8f81-47eb-8455-6457b3d772c5.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Rosey and Teddy",
+    "value": "55000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/rosey-and-teddy-21e298d4-e2a3-468f-8015-59ea0d30eda9.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Bearito Cabinito",
+    "value": "43000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bearito-cabinito-42966e28-a60a-45b3-9d90-892e4b4c0aea.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Foxini Lanternini",
+    "value": "38000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/foxini-lanternini-5c096fde-c208-47fe-b3bc-86a52fce4412.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Hackers",
+    "value": "35500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-hackers-51fad80b-e270-4994-b96d-0b420bb35fe7.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Quackini Snackini",
+    "value": "35000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/quackini-snackini-0f41359d-78ac-4b46-aa6e-12090dc4c7c4.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Fortunu and Cashuru",
+    "value": "30000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/fortunu-and-cashuru-765dfc9b-03ce-427c-a004-25f757cac986.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Chillis",
+    "value": "25000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-chillis-8b5efd65-f710-4d6c-826e-47fa25aa7c48.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Cerberus",
+    "value": "24500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cerberus-45dfb2ec-1432-4272-8f10-cf5fa267004e.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Cooki and Milki",
+    "value": "24000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cooki-and-milki-711f93ca-d16b-433b-9809-38358a160372.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Amigos",
+    "value": "23500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-amigos--7a76f969-bf2a-47cb-89ff-1af7d24004a9.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Festive 67",
+    "value": "23000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/festive-67-7221e9b8-ac2f-4656-8cab-12cdf56bd84f.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Reinito Sleighito",
+    "value": "23000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/reinito-sleighito-e18c56e1-2c73-4dda-8f0d-f2861303d2e5.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Cloverat Clapat",
+    "value": "22000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cloverat-clapat-df5e6ee8-8dd7-4398-b191-3aab8efa0e59.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Fragrama and Chocrama",
+    "value": "22000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/fragrama-and-chocrama-195368a8-6ecf-47ea-8f30-7f420ac19ba4.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Spooky and Pumpky",
+    "value": "20000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/spooky-and-pumpky-2df55dc7-d207-4546-b5bb-fbfa8fa92e80.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Sekolahs",
+    "value": "18000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-sekolahs-459cbbed-a2e3-4d32-b3ce-cc59abf07bb6.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Boppin bunny",
+    "value": "17000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/boppin-bunny-4a894238-84cc-4123-8272-9b4f5a0d0894.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Capitano Moby",
+    "value": "16500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/capitano-moby-08369614-14e3-4c38-a081-c766d349eb15.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Hopilikalika Hopilikalako",
+    "value": "16000",
+    "image": "https://pub-0da4d3f5ffc249f79653b80ad2ffefc6.r2.dev/brainrots/hopilikalika-hopilikalako-85adec49-a8f5-488c-a440-ea4012c37dec.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Coco and Mango",
+    "value": "15500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/coco-and-mango-6db72ad4-f493-4677-a747-adae373419b7.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Caylusaurus",
+    "value": "15000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/caylusaurus-db596559-a499-4188-9959-6e4c72efd71d.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Celestial Pegasus",
+    "value": "15000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/celestial-pegasus-e8ab6466-57c4-4b5a-a687-bd51861da408.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Sammyni Cakini",
+    "value": "15000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/sammyni-cakini-8bf43be4-33a4-49d0-9602-0b34eddb3df8.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Food Combinasion",
+    "value": "14000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-food-combinasion-c809bcf5-b4e8-472e-9dfe-e0872c0a5636.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Popcuru and Fizzuru",
+    "value": "14000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/popcuru-and-fizzuru-bbe57857-4679-4aef-b7ec-917c5c9243c1.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Tralaledon",
+    "value": "14000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tralaledon-6926de57-0e64-4164-a437-33a27d9c4e61.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Celularcini Viciosini",
+    "value": "12000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/celularcini-viciosini-33d490a8-c374-478c-8148-a26e328d3c1d.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Fragola La La La",
+    "value": "12000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/fragola-la-la-la-bd907e99-ebc8-41b5-92a5-e510924778bd.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Tacoritas",
+    "value": "12000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-tacoritas-e3e97c24-1791-48d2-bb0b-4dff33fcfb66.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Sand Sand Sand",
+    "value": "12000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/sand-sand-sand-a2c1aa2a-7d37-480c-be2c-bfcfec0c419a.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Guest 666",
+    "value": "11000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/guest-666-18fa0007-a9fb-463d-8241-d9521b9a97d8.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Fruits",
+    "value": "11000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-fruits-93d0e70a-0e09-4f1b-b99a-75b233bd45eb.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Burguro And Fryuro",
+    "value": "10000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/burguro-and-fryuro-f8ed97a8-6fad-4ed4-a054-b7060ef0e28c.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Gym Bros",
+    "value": "10000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/gym-bros-eca3d2fb-1128-41dc-be96-cb06b3baabca.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Jolly Jolly Sahur",
+    "value": "10000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/jolly-jolly-sahur-7706af6e-bc8c-40f2-bbd4-3bf21407f2f4.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Hotspotsitos",
+    "value": "10000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-hotspotsitos-b2f047d9-266a-4a99-bceb-267c2d802c45.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Rubrikiko",
+    "value": "9000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/rubrikiko-bd388317-8d8e-4f12-ac25-39cb8f19db26.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Steakini Fattini",
+    "value": "9000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/steakini-fattini-a28851a8-ccf7-4528-ad62-008ec4127cea.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Cash or Card",
+    "value": "8000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cash-or-card-d2d50717-eedb-42b2-b7d0-9a34598ec868.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Spaghettis",
+    "value": "7500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-spaghettis-7c824762-ffea-4412-9256-343cb5e0f7f1.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Chillin Chili",
+    "value": "7000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chillin-chili-243c1276-5b8d-4cd4-af24-3bc9221af086.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Garama and Madundung",
+    "value": "6000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/garama-and-madundung-c5b21d78-ebf3-4de3-b6b2-fa233e15ea88.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Chicleteira Surfeiteira",
+    "value": "6000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chicleteira-surfeiteira-fc5895a2-7c00-41e3-b65b-17e7521ec50e.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Chipso and Queso",
+    "value": "6000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chipso-and-queso-8b37da29-75f6-434e-9a29-8815c66aef27.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Easter Grande",
+    "value": "6000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-easter-grande-91d21eee-b970-49eb-9d20-7c653dce9605.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Ginger Sekolah",
+    "value": "6000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-ginger-sekolah-b928a274-1541-40cd-be73-17d6817c5c91.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Secret Combinasion",
+    "value": "6000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-secret-combinasion-16c20ff7-8fe5-4db8-8097-bbfd5843f55e.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Taco Combinasion",
+    "value": "6000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-taco-combinasion-586284f5-592a-4c67-861b-dad213c265cc.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Primos",
+    "value": "6000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-primos-f9c6c4a8-af61-47cf-8e72-be7e182f809e.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Puggies",
+    "value": "5500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-puggies-65930ef7-b645-4f4b-918b-a61dc460c636.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Nacho Spyder",
+    "value": "5300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/nacho-spyder-fec318a1-f068-481e-8e22-4a80db7af156.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Gobblino Uniciclino",
+    "value": "5000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/gobblino-uniciclino-2aaf330a-8e4d-4b54-9440-e43d62052d02.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Extinct Grande",
+    "value": "5000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-extinct-grande-067cbb2b-9ca3-48b3-a5f5-c3bf87ccf02c.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Money Money Bros",
+    "value": "5000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/money-money-bros-3d5c8396-fa52-4a41-ac45-b69c34123b39.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Orcaledon",
+    "value": "5000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/orcaledon-1784e895-92e7-4251-bf35-101a99d16edd.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Rosetti Tualetti",
+    "value": "5000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/rosetti-tualetti-5bb46edc-091e-49f6-a73a-c517ccddd867.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Sammyni Fattini",
+    "value": "5000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/sammyni_fattini-e6be13c7-6812-40e9-b578-96e06b55a006.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Swaggy Bros",
+    "value": "5000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/swaggy-bros-cccda6dc-9992-4502-99e0-6bcb10e9d5d2.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Bros",
+    "value": "4500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-bros-10353672-0448-436f-abcd-79d48d0db248.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Money Money Reindeer",
+    "value": "4500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/money-money-reindeer-9110711b-76b5-4c16-ac8c-4aea583c5f7c.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "W or L",
+    "value": "4300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/w-or-l-39ab2486-4875-4aeb-b058-40569ebe6e16.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Abyssaloco",
+    "value": "4000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/abyssaloco-dbef0190-38da-468d-a7b8-a2ea0a8bb351.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Eviledon",
+    "value": "4000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/eviledon-e9da2d2e-3898-47c6-9e69-8770e2f75b29.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Spooky Grande",
+    "value": "4000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-spooky-grande-0c5e4d22-3831-4ca3-995f-07a28abf1a27.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Las Sis",
+    "value": "4000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/las-sis-3f98baa7-0557-48c8-8758-2206e2154e8f.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "John Doe",
+    "value": "3850",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/john-doe-26cb30f4-d2dc-4ec6-bd38-162e3ec57455.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Lovin Rose",
+    "value": "3500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/lovin-rose-d06f6679-f58b-4884-b35e-3407b5219e7a.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Tacorita Bicicleta",
+    "value": "3500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tacorita-bicicleta-46b39e6f-9152-4435-a267-c6fcf3ccdf05.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Bananito",
+    "value": "3000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bananito-bc3454f7-daa0-431c-82b3-1f3b864a224c.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Gold Gold Gold",
+    "value": "3000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/gold-gold-gold-e003111d-feb8-4c6d-b4ce-66a3036ae47f.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Anniversary Grande",
+    "value": "3000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-anniversary-grande-43ab23ac-728c-465a-8406-59ed9461f5f7.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Romantic Grande",
+    "value": "3000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-romantic-grande-8d3edeae-332c-4833-8251-4aa99fad97ce.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Mariachis",
+    "value": "3000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-mariachis-04c14a35-09f9-4672-a816-3c235e50a447.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Planitos",
+    "value": "3000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-planitos-ec725d4d-8fa8-46fc-9bc9-953d7baa334b.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Tictac Sahur",
+    "value": "3000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tictac-sahur-aaec4647-31ce-42d8-9f15-ae964249d209.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Strawberrita",
+    "value": "3000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/strawberrita-da518307-2404-4c81-87ca-20f978acd94f.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Ventoliero Pavonero",
+    "value": "3000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ventoliero-pavonero-e9535b1e-daf6-4b64-9ff5-b665d793083e.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Jolly Grande",
+    "value": "2600",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-jolly-grande-97ce0ea9-712d-418f-baa8-3da17d0f937f.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Tang Tang Keletang",
+    "value": "2500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tang-tang-keletang-bd409b3e-cd28-49aa-8195-bf49c5a82381.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Lavadorito Spinito",
+    "value": "2400",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/lavadorito-spinito-95d6709c-e73a-49ce-bcac-9c083237d871.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Girafini Raftini",
+    "value": "2300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/girafini-raftini-938828f1-29a8-449c-b191-6908f6486182.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Ketchuru and Musturu",
+    "value": "2300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ketchuru-and-musturu-ab6eddf4-d65c-42b9-bb64-5d037b730185.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Tuff Toucan",
+    "value": "2300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tuff-toucan-b042b4c1-b5ee-4c4a-8ccd-42d162378f6c.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "1x1x1x1",
+    "value": "2000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/1x1x1x1-11a5cbb7-ee7c-4689-92ed-a90bf6254929.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Ketupat Kepat",
+    "value": "2000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ketupat-kepat-a25ed330-0fcd-4b62-92db-b2983f78c432.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Chicleteira Cupideira",
+    "value": "2000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chicleteira-cupideira--cc2d494b-39e9-4b88-af1e-99b4743e30cc.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Chicleteira Noelteira",
+    "value": "2000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chicleteira-noelteira-04011fc7-9bc1-4f09-8285-21cf28c64d35.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Jolly Combinasionas",
+    "value": "2000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-jolly-combinasionas-c27532fa-4cd7-498a-8b77-aaefec0278a7.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Bunito Bunito Spinito",
+    "value": "1900",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bunito-bunito-spinito--443d873e-a5ac-42fd-a97d-02bbfb17deb4.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Nuclearo Dinossauro",
+    "value": "1700",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/nuclearo-dinossauro-6f0dde87-442e-470c-8ce0-75fed305e39e.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Mariachi Corazoni",
+    "value": "1700",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/mariachi-corazoni-5fc5e021-cf32-486e-898b-142c6d3d9a02.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Combinasionas",
+    "value": "1600",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-combinasionas-b25f5561-3fb3-4d95-8cd9-562ee17c302c.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Camera Ramena",
+    "value": "1500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/camera-ramena-52884ce5-fd83-40d5-982e-72b4075e90bc.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Capitano Gullini",
+    "value": "1500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/capitano-gullini-566f5359-f008-462a-bfb6-13a8f2f2fbd9.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los 67",
+    "value": "1500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-67-2df78fe5-5e2e-414d-b2c2-d725317019bf.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Mieteteira Bicicleteira",
+    "value": "1500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/mieteteira-bicicleteira-af88312e-fe43-4032-95b8-ca7f976d3ea9.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Mobilis",
+    "value": "1300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-mobilis-c76d2961-2cc6-495f-a293-88188f261366.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Bacuru and Egguru",
+    "value": "1200",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bacuru-and-egguru-ecaee6ee-446f-49b2-9656-d3f5673f3585.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Candies",
+    "value": "1010",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-candies-5b729563-a95e-4720-96e2-d3ec5aae6d4d.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Esok Sekolah",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/esok-sekolah-384f0fe2-cb30-4245-883d-5354c2658549.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Money Money Puggy",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/money-money-puggy-79caf704-2477-412c-9825-b769ec85dd83.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Spaghetti Tualetti",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/spaghetti-tualetti-b50aa107-6b82-4a94-87c2-49dac24cb90b.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Aquarino",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/aquarino-966d72cb-bca2-41bf-a5a3-771927ac36e1.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Brunito Marsito",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/brunito-marsito-7c329767-c594-4871-9736-a37fec422dfa.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Chill Puppy",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chill-puppy--f7c6c8c0-5192-4c55-a11d-b90b668ed465.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "DJ panda",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/dj-panda--ad104efe-fe85-4871-9648-82c7dbfd5faa.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "GOAT",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/goat-8c3f5673-a4d0-4566-a6b0-21f23d40ddb1.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Swag Soda",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/swag-soda-4b2f71cd-66d2-4195-a2e2-056ff76211e4.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Grande Combinasion",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-grande-combinasion-fadc7e6b-cb04-45cc-a31e-17fe9fc997e3.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Sahur Combinasion",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-sahur-combinasion-7dcc0e62-0d5b-4372-a046-1abaa8dda8da.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Vacca Jacko Linterino",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-vacca-jacko-linterino-a33dbc30-1ded-4dc0-b68b-ed8d05a717df.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Vacca Prese Presente",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-vacca-prese-presente-1afa8bd0-f4db-4e79-987d-41118232c297.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Burritos",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-burritos-67393fc0-c5be-4368-a68b-a699e87d72e7.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Mi Gatitos",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-mi-gatitos-da683f89-1442-4353-b8b4-c31195f0c29a.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Spooky Combinasionas",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-spooky-combinasionas-ac7a64b3-4114-4503-9b25-e01e9040604c.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Noo my Eggs",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/noo-my-eggs-567e0ea3-ed70-4972-8a60-2e1d7899454d.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Noo my Gold",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/noo-my-gold-c39ac985-21e3-4e9c-9701-6f146569fb9b.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Noo my Heart",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/noo-my-heart-00dc43fa-f746-48fc-825c-bed077995354.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Rocco Disco",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/rocco-disco--e9339eaa-79c5-463c-80b7-c817bb9f148d.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "spinny hammy",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/spinny-hammy-7858e727-6e12-4735-b40e-30688e952600.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Telemorte",
+    "value": "1000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/telemorte-0531e5f1-421c-4a5f-940f-5979e105a1f3.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Chicleteiras",
+    "value": "990",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-chicleteiras-9af15489-e265-434d-aa24-5a9f2b0a8788.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Quesadillo Vampiro",
+    "value": "900",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/quesadillo-vampiro-dec4465c-deff-4a54-bf9f-e7cd1da532ba.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Vulturino Skeletono",
+    "value": "900",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/vulturino-skeletono-ddebd8bc-f73e-486f-b118-c5edc8e839a4.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Chicleteirina Bicicleteirina",
+    "value": "800",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chicleteirina-bicicleteirina--521ad02f-d92c-44e1-aacd-4fcaff533c8a.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los 25",
+    "value": "800",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-25-08a3dc4a-5259-4a6f-ad30-d13302990968.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Chicleteira Bicicleteira",
+    "value": "800",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chicleteira-bicicleteira-cb10e9d7-6226-461d-867f-6e464b6530c1.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Noo my Candy",
+    "value": "750",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/noo-my-candy-c53b19fe-bfbe-428a-96d5-eb03655f60da.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Noo my Present",
+    "value": "700",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/noo-my-present-0882b993-e238-4af1-a253-4b05059e0260.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Nooo My Hotspot",
+    "value": "700",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/nooo-my-hotspot-2f23b39a-617c-44ba-8426-ef84655ac752.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Karkerkar Combinasion",
+    "value": "600",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-karkerkar-combinasion-1afae62d-215d-4101-8956-175ff6019bcd.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Sweethearts",
+    "value": "600",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-sweethearts-54acb03b-3ff4-4bae-a944-30a28305e220.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Ombrello Topolino",
+    "value": "600",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ombrello-topolino-9fc6c3bf-3118-4fa2-8e17-5dad8f9da8f8.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Sushi Inu",
+    "value": "600",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/sushi-inu-9d92e5ec-81b5-4d47-960e-8a1ab599a271.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Yess my examine",
+    "value": "600",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/yess-my-examine-391b4d40-9702-4530-ae9a-acb04574b371.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Spyderinis",
+    "value": "600",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-spyderinis-0b45df2a-b7fd-43b9-9210-dd848a856453.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Cucarachas",
+    "value": "530",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-cucarachas-e6a3923b-f391-4e23-8826-117c86a1224d.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "67",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/67-53a8f220-c2eb-4036-98de-204dbda6f8e6.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Matteos",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-matteos-e4219abe-9511-4f28-b267-4df62ccc06c5.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Vacca Saturno Saturnita",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-vacca-saturno-saturnita-18c60f57-f9b0-40a4-a8b2-cde7d6ad045f.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Bunny Bunny Bunny Sahur",
+    "value": "500",
+    "image": "https://pub-0da4d3f5ffc249f79653b80ad2ffefc6.r2.dev/brainrots/bunny-bunny-bunny-sahur-15491bf1-60ab-409b-b881-620141094925.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Burrito Bandito",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/burrito-bandito-8fb700bf-8879-460e-ae4d-50033adeddda.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Las Tralaleritas",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/las-tralaleritas-9a8b6920-bf6b-45df-9beb-ad78b2d2648e.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Las Vaquitas Saturnitas",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/las-vaquitas-saturnitas-9e71e962-2c97-4758-877e-afdb7e0014ac.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Gelato Lumacho",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/gelato-lumacho-96c6792e-1d98-47dc-a4f4-fcc2ad492357.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Leprechaun Lucky Block",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/leprechaun-lucky-block-2381ee0f-789c-4e36-a2d8-e1d3766ce648.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "List List List Sahur",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/list-list-list-sahur-bde4de19-a775-479b-9f8e-08ead9c79a21.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Nooo My Hotspotsitos",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-nooo-my-hotspotsitos-c1d974ac-0d4c-406a-be88-26b17b80e3a3.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Naughty Naughty",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/naughty-naughty-9d1aebee-141c-4a8d-967a-8e38b8eb97ec.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Please my Present",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/please-my-present-7ef34d16-f330-4fa8-9796-334444f73613.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Quesadilla Crocodila",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/quesadilla-crocodila-d89e5bed-3f55-4419-8492-80fbcd16b2b6.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Sammyni Spyderini",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/sammyni-spyderini-3c927b29-aac7-49f7-a237-e615eb3f3031.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Santa Hotspot",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/santa-hotspot-62bc95af-a3af-4eb2-af6a-e62791cb92d4.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Santteo",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/santteo-125b17c0-6db9-4c47-a8fd-2fd908bea262.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Tung Tung Tung Sahur",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/tung-tung-tung-sahur-86142d59-9392-4390-bc62-732bb2418c77.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Snailo Clovero",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/snailo-clovero-1f31d6c8-e6cc-4f6a-9315-43be4298a563.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Trenostruzzo Turbo 4000",
+    "value": "500",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/trenostruzzo-turbo-4000-dd3a757e-c898-4250-99a6-13a3c3adae53.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Cupid Hotspot",
+    "value": "470",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cupid-hotspot-c02be4c8-be76-4ab0-9d99-75accb8a985e.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Bunitos",
+    "value": "450",
+    "image": "https://pub-0da4d3f5ffc249f79653b80ad2ffefc6.r2.dev/brainrots/los-bunitos-8d65e006-f701-4715-9541-9e7d7d7e3d8d.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Chimnino",
+    "value": "430",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chimnino-1c028b42-4eeb-4efe-9455-e5065255d5b3.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Baskito",
+    "value": "350",
+    "image": "https://pub-0da4d3f5ffc249f79653b80ad2ffefc6.r2.dev/brainrots/baskito-cacc970f-3ae4-4ea9-9af9-47dc56af3206.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Chachechi",
+    "value": "350",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chachechi-3c7df367-42b5-4964-b6f8-c92518a20326.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Coffin Tung Tung Tung Sahur",
+    "value": "350",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/coffin-tung-tung-tung-sahur-495ca907-35e9-4151-9abb-ffada1ce232a.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Perrito Burrito",
+    "value": "350",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/perrito-burrito-21349fe5-a1a7-4abe-871d-551d5028782a.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Extinct Matteo",
+    "value": "340",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/extinct-matteo-054f6edb-ea9c-42a1-8b15-206ba8662f45.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "25",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/25-b6d87e93-ed55-48be-808e-e9e3473749f9.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Noo my examine",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/noo-my-examine-0e8b7ea4-68f1-4d7a-afe0-61e0fae36968.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Berryno",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/berryno-2ecb84b6-3b9f-4687-b0a8-9dc299990514.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Bisonte Giuppitere",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bisonte-giuppitere-19ec47df-f372-4ea2-99db-14ae60d25ee6.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Bunnyman",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/bunnyman-05634e8e-7c70-43d1-8f45-0379ba43a3f7.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Buntteo",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/buntteo-396600dc-7d1a-449c-9d6e-c9faddb2c950.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Dul Dul Dul",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/dul-dul-dul-dcb43382-f76b-4528-b6a5-cf2ec0eac877.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "La Cucaracha",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/la-cucaracha-fe17ae51-98b9-44e8-b966-1716da2d4eaf.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Jobcitos",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-jobcitos-cd85339a-94da-4bce-b6ae-08e5e7f483cc.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Quesadillas",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-quesadillas-3cf1c8c9-4856-471a-9412-9623d1f0ed56.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los trios",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-trios-db5993d1-aabc-4353-b26b-fa5e1119caab.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Pirulitoita Bicicleteira",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pirulitoita-bicicleteira-6edcd26a-8364-406d-849a-2cc29694b6a8.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Pot Pumpkin",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pot-pumpkin-048d5f98-6ddb-42a1-b6cf-3c481d3fd46a.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Pumpkini Spyderini",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pumpkini-spyderini-30083fc5-b83a-4bec-9c75-36b8f66bc5c3.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Reindeer Tralala",
+    "value": "300",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/reindeer-tralala-7a49e710-b0cb-4bf8-834b-e50fdcfefbae.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Buho De Volto",
+    "value": "250",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/buho-de-volto-1ef4e393-3805-45e4-824d-7bb4f6569cb2.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Rang Ring Bus",
+    "value": "250",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/rang-ring-bus-559cbd27-0f6e-4c54-b681-3da6c79e1a29.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Extinct Tralalero",
+    "value": "240",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/extinct-tralalero-838c6829-891e-496c-a973-30ff855634fa.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Donkeyturbo Express",
+    "value": "230",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/donkeyturbo-express-272c79e6-6188-4be0-9b70-fea069f233b5.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Churrito Bunnito",
+    "value": "210",
+    "image": "https://pub-0da4d3f5ffc249f79653b80ad2ffefc6.r2.dev/brainrots/churrito-bunnito-eac233e4-bc51-4926-939e-a88c286849bb.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Secret Lucky Block",
+    "value": "200",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/secret-lucky-block-49285fe4-78a5-47ea-b1ae-188f94166ec2.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Blackhole Goat",
+    "value": "200",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/blackhole-goat-f4e7ca33-3a4d-487a-80b0-03cbf7e0e990.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Boatito Auratito",
+    "value": "200",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/boatito-auratito-601aed07-0dd4-47a4-ac57-f9e6ba57b98e.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Chimpanzini Spiderini",
+    "value": "200",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/chimpanzini-spiderini--b78cbc6e-31bd-4d6d-934b-6838869f323d.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Pot Hotspot",
+    "value": "200",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/pot-hotspot-739dbeae-46a3-43db-93fd-9fb34ce878c8.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Octoball",
+    "value": "200",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/octoball-19036e19-b768-4ad3-b230-9547e5fbe588.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Orb Mochi",
+    "value": "200",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/orb-mochi-c6d7cfec-c6fe-4a50-a361-a65a9b8b2cea.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Agarrini La Palini",
+    "value": "100",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/agarrini-la-palini-2bc4ffdd-f099-4b13-a004-4899f109bf7d.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Cuadramat and Pakrahmatmamat",
+    "value": "100",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/cuadramat-and-pakrahmatmamat-74760897-9592-4eaf-968f-ee9c5a2e7614.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Torrtuginni Dragonfrutini",
+    "value": "100",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/torrtuginni-dragonfrutini-66d01e88-b615-4a50-8f78-1b054d5cdfed.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Karkerkar Kurkur",
+    "value": "100",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/karkerkar-kurkur-8fd9a3d9-14f2-4232-80e8-3e8e5ec3946b.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Karkeritos",
+    "value": "100",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-karkeritos-e64a579e-0f66-4dfe-8d80-6d60879f5530.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "To to to Sahur",
+    "value": "100",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/to-to-to-sahur-05f310bc-c5fe-4c0e-846d-334bf40f90b7.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Trickolino",
+    "value": "100",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/trickolino-a53e2102-4da8-4785-90d1-5559b9aa3882.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Triplito Tralaleritos",
+    "value": "100",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/triplito-tralaleritos-25ab757c-2992-4253-86b0-b14a81087021.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Zombie Tralala",
+    "value": "100",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/zombie-tralala-a2d2e9d9-1966-452c-ac74-da4d8c49e929.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Guerriro Digitale",
+    "value": "90",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/guerriro-digitale-4f69c24b-0aeb-4c5b-8abd-73bae7f42bc7.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Jackorilla",
+    "value": "64",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/jackorilla-b9c98b5f-d1a9-4aea-8aac-91fd456b0391.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Ho Ho Ho Sahur",
+    "value": "60",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/ho-ho-ho-sahur-293ae545-abef-40e3-baf7-3b5fb14779f3.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Futbolini Skatini",
+    "value": "53",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/futbolini-skatini-9059c933-1dc9-4126-8715-2114ce3743d3.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Giftini Spyderini",
+    "value": "53",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/giftini-spyderini-52e0c050-7c55-4e83-9513-173fb2b0a87b.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Luck Luck Sahur",
+    "value": "53",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/luck-luck-sahur-c497ad25-18eb-47f5-b4f1-926a015a3ed7.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Job Job Job Sahur",
+    "value": "50",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/job-job-job-sahur-726998cd-6acf-4eed-a1ff-e178e026c477.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Horegini Boom",
+    "value": "43",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/horegini-boom-d6934b45-f226-4697-8e96-2454bd387252.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Karker Sahur",
+    "value": "40",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/karker-sahur--e9fcf38b-0a22-4823-b774-9d6b409c8a89.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Frankentteo",
+    "value": "35",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/frankentteo-93ece86c-3cf4-45d8-a10e-96010ec73beb.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Tortus",
+    "value": "34",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-tortus-683412bf-edd5-4e2e-b738-847bfa56410c.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Love Love Love Sahur",
+    "value": "34",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/love-love-love-sahur--dfd28208-85ea-4768-8f6d-83facf80115b.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Eggdin Egg Dun Dun",
+    "value": "30",
+    "image": "https://pub-0da4d3f5ffc249f79653b80ad2ffefc6.r2.dev/brainrots/eggdin-egg-dun-dun-3d8cc727-aac5-4667-b473-1fee4dbb117e.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Eid Eid Eid Sahur",
+    "value": "30",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/eid-eid-eid-sahur-330fe77f-7d80-4d8a-886a-64c56787c4b8.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Graipuss Medussi",
+    "value": "30",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/graipuss-medussi-031be7ce-b04f-4570-91dc-efb150ce3c0c.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Easter Easter Easter Sahur",
+    "value": "10",
+    "image": "https://pub-0da4d3f5ffc249f79653b80ad2ffefc6.r2.dev/brainrots/easter-easter-easter-sahur-be08f7ab-ea0c-45bc-8e01-9f5c174aa665.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Los Tralaleritos",
+    "value": "2",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/los-tralaleritos-8e1363e0-aeb6-48f7-b849-03a16d062ecb.webp",
+    "rarity": "Secret"
+  },
+  {
+    "name": "Headless Horseman",
+    "value": "30000000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/headless-horseman-5ad7fbd9-cead-48be-b9c1-a53493fe69d1.webp",
+    "rarity": "OG"
+  },
+  {
+    "name": "Strawberry Elephant",
+    "value": "2800000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/strawberry-elephant-ffc5dae2-ead4-4688-b5b4-b5953eac99c2.webp",
+    "rarity": "OG"
+  },
+  {
+    "name": "John Pork",
+    "value": "1330000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/john-pork-5601c8ae-3748-42ab-9437-21b5650cda0e.webp",
+    "rarity": "OG"
+  },
+  {
+    "name": "Meowl",
+    "value": "1300000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/meowl-4da886ad-6540-4f12-894a-51aa4a95cba7.webp",
+    "rarity": "OG"
+  },
+  {
+    "name": "Skibidi Toilet",
+    "value": "833000",
+    "image": "https://pub-85e0c3b055f44e068739b1c2f8eeba1d.r2.dev/brainrots/skibidi-toilet-e5639e62-9f47-4789-8880-70166a7e3d43.webp",
+    "rarity": "OG"
+  }
+]
